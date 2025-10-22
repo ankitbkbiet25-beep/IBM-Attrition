@@ -1,0 +1,16 @@
+Feature,Importance
+cat__OverTime_Yes,0.7746548
+ord__StockOptionLevel,0.4160308
+ord__JobLevel,0.26836935
+cat__MaritalStatus_Single,0.24853557
+num__NumCompaniesWorked,0.22093838
+ord__EnvironmentSatisfaction,0.20085438
+ord__JobSatisfaction,0.18707599
+num__Age,0.18502699
+num__TotalWorkingYears,0.16887088
+num__MonthlyIncome,0.15722708
+cat__BusinessTravel_Travel_Frequently,0.1554697
+num__DistanceFromHome,0.14471166
+num__YearsSinceLastPromotion,0.10419154
+cat__JobRole_Laboratory Technician,0.083304174
+cat__BusinessTravel_Travel_Rarely,0.016955834

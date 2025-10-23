@@ -8,7 +8,7 @@ import matplotlib.ticker as mtick
 import joblib
 import shap
 
-st.set_page_config(page_title="IBM Attrition Dashboard",layout="wide")
+st.set_page_config(page_title="IBM Attrition Dashboard",layout="centered")
 
 st.title("IBM Attrition Dashboard")
 st.subheader("Exploring insights & predict attrition risk")
